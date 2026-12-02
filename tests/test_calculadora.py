@@ -20,4 +20,3 @@ class TestCalculadora(unittest.TestCase):
     def test_dividir_por_zero(self):
         with self.assertRaises(ValueError):
             dividir(5, 0)
-
