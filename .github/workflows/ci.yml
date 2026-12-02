@@ -1,3 +1,4 @@
+
 name: Pipeline CI
 
 on:
@@ -17,6 +18,12 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      - name: Cache do pip
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-3.12-flake8-v1
 
       - name: Instalar Flake8
         run: pip install flake8
