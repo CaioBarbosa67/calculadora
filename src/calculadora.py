@@ -1,4 +1,3 @@
-
 def somar(a, b):
     return a + b
 
@@ -25,3 +24,7 @@ def raiz(a):
     if a < 0:
         raise ValueError("Não existe raiz quadrada real de número negativo")
     return a ** 0.5
+
+
+def porcentagem(valor, percentual):
+    return valor * percentual / 100

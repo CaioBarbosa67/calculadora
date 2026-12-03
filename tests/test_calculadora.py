@@ -1,7 +1,6 @@
-
 import unittest
 from src.calculadora import (
-    somar, subtrair, multiplicar, dividir, potencia, raiz
+    somar, subtrair, multiplicar, dividir, potencia, raiz, porcentagem
 )
 
 
@@ -32,6 +31,9 @@ class TestCalculadora(unittest.TestCase):
     def test_raiz_de_numero_negativo(self):
         with self.assertRaises(ValueError):
             raiz(-1)
+
+    def test_porcentagem(self):
+        self.assertEqual(porcentagem(200, 10), 20)
 
 
 if __name__ == "__main__":
