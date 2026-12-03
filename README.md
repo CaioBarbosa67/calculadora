@@ -11,6 +11,7 @@ Calculadora desenvolvida em Python com operações matemáticas, testes automati
 - Divisão
 - Potência
 - Raiz quadrada
+- Porcentagem
 
 ## Como executar os testes
 
@@ -35,11 +36,13 @@ python -m flake8 src tests --max-line-length=100
 
 O projeto utiliza GitHub Actions para automatizar a verificação do código e a execução dos testes.
 
-A pipeline terá etapas de build, teste, package e deploy.
+A pipeline possui etapas de build, teste, package e deploy em staging e produção.
 
 ## Versões
 
 - Versão inicial: quatro operações, potência e raiz quadrada.
+- Versão 1.0.0: adiciona porcentagem e validação da pipeline com aprovação manual em produção.
+- Versão 1.0.1: demonstração de deploy contínuo em produção.
 
 ## Autor
 
