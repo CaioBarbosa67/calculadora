@@ -1,6 +1,8 @@
 
 import unittest
-from src.calculadora import somar, subtrair, multiplicar, dividir
+from src.calculadora import (
+    somar, subtrair, multiplicar, dividir, potencia, raiz
+)
 
 
 class TestCalculadora(unittest.TestCase):
@@ -20,3 +22,17 @@ class TestCalculadora(unittest.TestCase):
     def test_dividir_por_zero(self):
         with self.assertRaises(ValueError):
             dividir(5, 0)
+
+    def test_potencia(self):
+        self.assertEqual(potencia(2, 3), 8)
+
+    def test_raiz(self):
+        self.assertEqual(raiz(9), 3)
+
+    def test_raiz_de_numero_negativo(self):
+        with self.assertRaises(ValueError):
+            raiz(-1)
+
+
+if __name__ == "__main__":
+    unittest.main()
