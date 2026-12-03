@@ -1,0 +1,4 @@
+
+O que aconteceu: na v1.0.0 a produção esperou aprovação, e na v1.0.1 publicou sozinha.
+Quem decidiu: na v1.0.0, eu, ao aprovar; na v1.0.1, a pipeline, depois de passar nos testes.
+Onde usaria cada um: aprovação manual em sistemas críticos (banco, saúde) e deploy automático em sistemas com bons testes e entregas frequentes.
